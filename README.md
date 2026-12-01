@@ -68,7 +68,7 @@ The dataset is publicly available on Kaggle:
 
 2. Install the required libraries:
 
-   `pip install numpy pandas matplotlib seaborn scikit-learn jupyter`
+   `pip install -r requirements.txt`
 
 3. Download `hotel_bookings.csv` from Kaggle and place it in the same directory as the notebook.
 
